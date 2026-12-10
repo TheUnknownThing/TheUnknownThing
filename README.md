@@ -15,9 +15,9 @@
 
 I'm an undergraduate in the [ACM Honors Class](https://acm.sjtu.edu.cn/) at **Shanghai Jiao Tong University** and a research intern at the [Shanghai Innovation Institute](https://sii.edu.cn/).
 
-I work on pretraining data pipelines and efficient training infrastructure. I contributed to [**801-30B-A3B-Base**](https://github.com/GAIR-NLP/801-30B), check out our tech report!
+I work on **systems and data for large-scale LLM pretraining**. I co-authored [**DModel**](https://arxiv.org/pdf/2612.15224), a distributed training framework powering Nex N2.6, Nex N3-30B, and Nex N3-266B, and contributed to pretraining [**Nex N3-266B-Base**](https://github.com/sii-nex/Nex-N3-266B-Base/blob/main/report.pdf) and [**801-30B-A3B-Base**](https://github.com/GAIR-NLP/801-30B/blob/main/report.pdf).
 
-Beyond research, I enjoy building network tools, photographing, and playing Slay the Spire. Visit my [blog](https://theunknownth.ing/) for more!
+Beyond research, I enjoy building network tools, photography, and playing Slay the Spire. Visit my [blog](https://theunknownth.ing/) for more!
 
 <div align="center">
   <h3>📊 GitHub Analytics</h3>
